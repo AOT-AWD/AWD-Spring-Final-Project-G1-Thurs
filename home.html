@@ -1,0 +1,213 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Birthstone&family=Zain:wght@300;400;700;800&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+    <title>Home - Samara's Market</title>
+</head>
+
+<body>
+
+    <!--Navbar-->
+    <nav id="mainNavbar" class="navbar sticky-top navbar-expand-lg">
+        <div class="container">
+
+            <a id="brandLogo" class="navbar-brand" href="./home.html">Samara's Market</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+            <div class="collapse navbar-collapse justify-content-between" id="navLinks">
+
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a id="homeLink" class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="aboutLink" class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="productsLink" class="nav-link" href="products.html">Products</a>
+                    </li>
+                </ul>
+
+                <button id="shopButton" class="btn"><a class="nav-link" href="cart.html">View Cart</a></button>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!--carousel-->
+    <!--when doing any image path, make sure to do ./photos/IMAGEFILENAME-->
+  <div class="carousel-wrapper">
+    <div id="shopCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#shopCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#shopCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#shopCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#shopCarousel" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#shopCarousel" data-bs-slide-to="4"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./IMG_9272.jpeg" class="d-block w-100 carousel-img" alt="Fragrances">
+        </div>
+        <div class="carousel-item">
+          <img src="./photos/IMG_9023.jpeg" class="d-block w-100 carousel-img" alt="Collection">
+        </div>
+        <div class="carousel-item">
+          <img src="./photos/IMG_9022.jpeg" class="d-block w-100 carousel-img" alt="Collection">
+        </div>
+        <div class="carousel-item">
+          <img src="./photos/IMG_9028.jpeg" class="d-block w-100 carousel-img" alt="Collection">
+        </div>
+        <div class="carousel-item">
+          <img src="./photos/skincare.jpg" class="d-block w-100 carousel-img" alt="Skincare">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#shopCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#shopCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+
+    <!--purpose section-->
+   <section class="homePurpose container-fluid p-0">
+    <img src="./photos/IMG_9029.jpeg" alt="Purpose Image">
+</section>
+
+    <!--services-->
+<div class="text-center pt-4 pb-2">
+  <h1 class="services-heading">~ Services by Samara ~</h1>
+</div>
+
+   <section class="serviceSection py-5">
+  <div class="container">
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-4">
+        <div id="customCard1" class="card h-100">
+          <img src="https://i.pinimg.com/1200x/46/1a/ff/461aff013b76d8b18245b12542994ae2.jpg" class="card-img-top" alt="Color Analysis">
+          <div class="card-body text-center">
+            <h5 id="cardTitle1">Color Analysis</h5>
+            <p id="cardText1">Struggling to find your unique color palette? No worries! Get a professional color analysis to find your color season.</p>
+            <a href="#" id="customBtn1" class="btn">Learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div id="customCard2" class="card h-100">
+          <img src="https://lewkin.com/cdn/shop/files/001_Dark_20blue_0d0aa66c-f8e3-4ae0-93b2-bf5a3b7b28d5.webp?pad_color=fff&v=1758612265&width=940" class="card-img-top" alt="Capsule Wardrobe">
+          <div class="card-body text-center">
+            <h5 id="cardTitle2">Capsule Wardrobe</h5>
+            <p id="cardText2">Consultations perfect for frequent travelers. Learn all about packing light while staying stylish.</p>
+            <a href="#" id="customBtn2" class="btn">Learn more</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div id="customCard3" class="card h-100">
+          <img src="https://i.pinimg.com/1200x/5e/76/19/5e7619362b6cfce4d473cad9efe24ad0.jpg" class="card-img-top" alt="Upcycling Class">
+          <div class="card-body text-center">
+            <h5 id="cardTitle3">Upcycling Classes</h5>
+            <p id="cardText3"> Weekend workshops taught by Samara in partnership with Urban Jungle Thrift! Learn all about upcycling and turning trash into treasure.</p>
+            <a href="#" id="customBtn3" class="btn">Learn more</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!--mission & story-->
+    <section class="missionStory">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="mission-block">
+                        <p><strong>Our Mission</strong></p>
+                        <p>Our mission is to provide high quality, trendy products that are both affordable and stylish.
+                            We aim to create a smooth shopping experience where customers can easily find items that match their lifestyle.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="mission-block">
+                        <p><strong>Our Story</strong></p>
+                        <p>Samara's Market started with a simple idea and to bring together fashion and fragrance in one place.
+                            What began as a small collection has grown into a store focused on modern trends and everyday essentials.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer id="mainFooter">
+        <div class="container">
+
+            <div class="row">
+
+                <!-- Contact Info -->
+                <div class="col-md-4" id="contactInfo">
+                    <h5 id="footerTitle">Contact Us</h5>
+                    <p>📍 123 Fashion Street, NY</p>
+                    <p>📞 (123) 456-7890</p>
+                    <p>✉️ samara@gmail.com</p>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-md-4">
+                    <h5 id="footerTitle">Newsletter</h5>
+                    <form>
+                        <input id="newsletterInput" type="email" class="form-control mb-2" placeholder="Enter your email">
+                        <button id="subscribeButton" class="btn w-100">Subscribe</button>
+                    </form>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-md-4">
+                    <h5 id="footerTitle">Follow Us</h5>
+                    <div id="socialLinks">
+                        <a href="https://www.instagram.com/">Instagram</a>
+                        <a href="https://x.com/">X</a>
+                        <a href="https://www.facebook.com/">Facebook</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div id="footerBottom">
+                <p>© 2026 Samara's Market. All rights reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+    <script src="./script.js"></script>
+</body>
+
+</html>

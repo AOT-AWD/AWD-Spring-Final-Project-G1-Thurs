@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Birthstone&family=Spicy+Rice&family=Zain:wght@300;400;700;800&family=Quicksand:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+
+    <title>Products - Samara's Shop</title>
+  </head>
+
+  <body>
+    <!--Navbar-->
+    <nav id="mainNavbar" class="navbar sticky-top navbar-expand-lg">
+      <div class="container">
+        <a id="brandLogo" class="navbar-brand" href="./index.html"
+          >Samara's Market</a
+        >
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navLinks"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navLinks"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a id="homeLink" class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a id="aboutLink" class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a id="productsLink" class="nav-link" href="products.html"
+                >Products</a
+              >
+            </li>
+          </ul>
+
+          <button id="shopButton" class="btn">
+            <a class="nav-link" href="cart.html">View Cart</a>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+
+    <header class="header">
+      <div class="hero-text">
+        <video class="hero-video" autoplay muted loop playsinline>
+        <source src="./photos/Untitled design.mp4" type="video/mp4" />
+      </video>
+        <h1>Women's Collection</h1>
+        <p>Discover the latest trends in women's fashion</p>
+      </div>
+    </header>
+
+    <!--Products-->
+    <main class="container my-5">
+      <div id="women-products" class="row g-4"></div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="mainFooter">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4" id="contactInfo">
+            <h5 class="footer-title">Contact Us</h5>
+            <p>📍 123 Fashion Street, NY</p>
+            <p>📞 (123) 456-7890</p>
+            <p>✉️ samara@gmail.com</p>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="footer-title newsletter">Newsletter</h5>
+            <form>
+              <input
+              id="newsletterInput"
+                type="email"
+                class="form-control mb-2"
+                placeholder="Enter your email"
+              />
+              <button id="subscribeButton" type="submit" class="btn w-100">Subscribe</button>
+            </form>
+          </div>
+
+          <div class="col-md-4">
+            <h5 class="footer-title">Follow Us</h5>
+            <div id="socialLinks">
+              <a href="https://www.instagram.com/">Instagram</a>
+              <a href="https://x.com/">X</a>
+              <a href="https://www.facebook.com/">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="footerBottom">
+          <p>© 2026 Samara's Market. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart & Checkout - Samara's Market</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Birthstone&family=Spicy+Rice&family=Zain:wght@300;400;700;800&family=Quicksand:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav id="mainNavbar" class="navbar sticky-top navbar-expand-lg">
+      <div class="container">
+        <a id="brandLogo" class="navbar-brand" href="./home.html"
+          >Samara's Market</a
+        >
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navLinks"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navLinks"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a id="homeLink" class="nav-link" href="home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a id="aboutLink" class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a id="productsLink" class="nav-link" href="products.html"
+                >Products</a
+              >
+            </li>
+          </ul>
+          <button id="shopButton" class="btn">View Cart</button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <h1 class="cart-heading text-center mb-5">
+        Your Shopping Cart
+      </h1>
+
+      <div class="row g-5">
+        <div class="col-lg-8">
+          <div id="cartItemsContainer" class="bg-white p-4 rounded">
+            <p class="text-center py-5">Your cart is empty.</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Order Summary</h5>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Subtotal</span>
+                <span id="subtotal">$0.00</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Shipping</span>
+                <span class="text-success">Free</span>
+              </div>
+              <hr />
+              <div class="d-flex justify-content-between fw-bold fs-5 mb-3">
+                <span>Total</span>
+                <span id="total">$0.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card shadow-sm border-0">
+            <div class="card-body">
+              <h5 class="card-title mb-3">Checkout Info</h5>
+              <form id="checkoutForm">
+                <div class="mb-3">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Address</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Credit Card</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="0000 0000 0000 0000"
+                    required
+                  />
+                </div>
+                <button type="submit" id="completeOrderBtn" class="btn w-100 py-2">
+                  Complete Order
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="mainFooter">
+      <div class="container">
+        <div class="row">
+          <!-- Contact Info -->
+          <div class="col-md-4" id="contactInfo">
+            <h5 id="footerTitle">Contact Us</h5>
+            <p>📍 123 Fashion Street, NY</p>
+            <p>📞 (123) 456-7890</p>
+            <p>✉️ samara@gmail.com</p>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-md-4">
+            <h5 id="footerTitle">Newsletter</h5>
+            <form>
+              <input
+                id="newsletterInput"
+                type="email"
+                class="form-control mb-2"
+                placeholder="Enter your email"
+              />
+              <button id="subscribeButton" class="btn w-100">Subscribe</button>
+            </form>
+          </div>
+
+          <!-- Social Media -->
+          <div class="col-md-4">
+            <h5 id="footerTitle">Follow Us</h5>
+            <div id="socialLinks">
+              <a href="https://www.instagram.com/">Instagram</a>
+              <a href="https://x.com/">X</a>
+              <a href="https://www.facebook.com/">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div id="footerBottom">
+          <p>© 2026 Samara's Market. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./cart.js"></script>
+  </body>
+</html>
